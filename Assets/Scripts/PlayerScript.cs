@@ -21,7 +21,8 @@ public class PlayerScript : MonoBehaviour
 
     //This is how many points we currently have
     public int Score = 0;
-
+//spirte renderer b/c HP is one
+    public SpriteRenderer HP;
     //Start automatically gets triggered once when the objects turns on/the game starts
     public float CurrentHealth = 6;
 
@@ -123,7 +124,7 @@ public class PlayerScript : MonoBehaviour
         {
             CurrentHealth = CurrentHealth - damage;
         }
-
+        HP.transform.localScale = new Vector3(CurrentHealth, HP.transform.localScale.y, HP.transform.localScale.z);
         if (CurrentHealth <= 0)
         {
             Die();
