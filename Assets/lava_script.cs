@@ -14,9 +14,9 @@ public class lava_script : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (transform.position.y <10 && player.Score>=1)
+        if (transform.position.y <60 && player.Score>=1)
         {
-            transform.position+=new Vector3(0,.5f,0)*Time.deltaTime;
+            transform.position+=new Vector3(0,1.2f,0)*Time.deltaTime;
         }
     }
 }
